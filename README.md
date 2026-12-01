@@ -1,4 +1,4 @@
-2026-12-01 화
+2026-12-02 수
 
 # 📚 Study Log Repository
 
