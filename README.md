@@ -1,4 +1,4 @@
-2026-12-05 토
+2026-12-06 토
 
 # 📚 Study Log Repository
 
