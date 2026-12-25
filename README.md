@@ -1,4 +1,4 @@
-2026-12-24 목
+2026-12-25 금
 
 # 📚 Study Log Repository
 
