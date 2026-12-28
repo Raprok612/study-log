@@ -1,4 +1,4 @@
-2026-12-27 일
+2026-12-28 월
 
 # 📚 Study Log Repository
 
