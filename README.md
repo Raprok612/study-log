@@ -1,4 +1,4 @@
-2027-01-01 금
+2027-01-02 토
 
 # 📚 Study Log Repository
 
